@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Tim Sepak Bola - TheSportsDB</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Katalog Tim Sepak Bola</h1>
+        <p class="subtitle">Data tim dan klub berbasis TheSportsDB API</p>
+      </div>
+      <form id="search-form" class="search-form" role="search">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Cari nama tim (contoh: Arsenal, Milan)..."
+          aria-label="Cari nama tim"
+        />
+        <button type="submit" class="btn btn-primary">Cari</button>
+        <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="status-bar" class="status-bar" aria-live="polite"></div>
+    <div id="cards-container" class="cards-grid"></div>
+  </main>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

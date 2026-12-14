@@ -1,0 +1,23 @@
+{
+  "name": "sportsdb-web",
+  "version": "1.0.0",
+  "description": "Aplikasi web frontend berbasis Node.js (HTML, CSS, JS) menggunakan TheSportsDB API dengan fitur daftar konten, pencarian, dan detail konten.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "thesportsdb",
+    "web-api",
+    "frontend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Tim - TheSportsDB</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/index.html" class="back-link">&larr; Kembali ke Daftar Tim</a>
+      <span class="badge-tag">Detail Klub</span>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="detail-status" class="status-bar" aria-live="polite">Memuat detail tim...</div>
+
+    <article id="detail-card" class="detail-card hidden">
+      <div id="banner-wrap" class="banner-wrap hidden">
+        <img id="team-banner" src="" alt="" class="team-banner" />
+      </div>
+
+      <div class="detail-body">
+        <div class="detail-header">
+          <img id="team-badge" src="" alt="" class="detail-badge" />
+          <div>
+            <h1 id="team-name">-</h1>
+            <p id="team-league" class="detail-league">-</p>
+          </div>
+        </div>
+
+        <dl class="meta-grid">
+          <div class="meta-item">
+            <dt>Negara</dt>
+            <dd id="team-country">-</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Tahun Berdiri</dt>
+            <dd id="team-formed">-</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Stadion</dt>
+            <dd id="team-stadium">-</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Kapasitas</dt>
+            <dd id="team-capacity">-</dd>
+          </div>
+        </dl>
+
+        <section class="description-section">
+          <h2>Profil &amp; Sejarah</h2>
+          <p id="team-desc">-</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <script type="module" src="/js/detail.js"></script>
+</body>
+</html>
